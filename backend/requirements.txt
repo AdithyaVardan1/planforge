@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+ezdxf
+Pillow
+anthropic
+google-genai
+pydantic
+python-multipart
+python-dotenv
+json-repair
